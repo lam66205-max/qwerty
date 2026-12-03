@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nguyễn Duy Lâm — Media &amp; Content Portfolio | FTU Hà Nội</title>
+  <meta name="description" content="Portfolio của Nguyễn Duy Lâm — Sinh viên Trường Đại học Ngoại thương Hà Nội (FTU), chuyên về Truyền thông, Sản xuất nội dung đa phương tiện, Quay dựng video &amp; Nhiếp ảnh." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Top Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#about" class="brand" aria-label="Nguyễn Duy Lâm - Trang chủ">
+        <span class="brand-mark">NDL</span>
+        <span class="brand-text">Nguyễn Duy Lâm</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Điều hướng chính">
+        <a href="#about" class="nav-link active" data-section="about" data-i18n="nav.about">Về bản thân</a>
+        <a href="#experience" class="nav-link" data-section="experience" data-i18n="nav.experience">Kinh nghiệm</a>
+        <a href="#activities" class="nav-link" data-section="activities" data-i18n="nav.activities">Ngoại khóa</a>
+        <a href="#videos" class="nav-link" data-section="videos" data-i18n="nav.videos">Video Portfolio</a>
+        <a href="#photos" class="nav-link" data-section="photos" data-i18n="nav.photos">Photo Portfolio</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Chuyển đổi ngôn ngữ">
+          <span class="lang-pill active" data-lang="vi">VI</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-pill" data-lang="en">EN</span>
+        </button>
+        <a href="#contact-card" class="btn btn-sm btn-primary nav-cta" data-i18n="nav.contact">Liên hệ</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Mở menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="#about" class="mobile-link" data-i18n="nav.about">Về bản thân</a>
+      <a href="#experience" class="mobile-link" data-i18n="nav.experience">Kinh nghiệm</a>
+      <a href="#activities" class="mobile-link" data-i18n="nav.activities">Ngoại khóa</a>
+      <a href="#videos" class="mobile-link" data-i18n="nav.videos">Video Portfolio</a>
+      <a href="#photos" class="mobile-link" data-i18n="nav.photos">Photo Portfolio</a>
+      <a href="CV TTS Media - Nguyen Duy Lam.pdf" target="_blank" rel="noopener" class="btn btn-primary mobile-cv-btn" data-i18n="hero.downloadCv">Xem CV (PDF)</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         SECTION 1: ABOUT ME (Học vấn, Kỹ năng, Liên hệ)
+         ========================================================= -->
+    <section id="about" class="section hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content reveal">
+            <div class="eyebrow-row">
+              <span class="eyebrow-badge" data-i18n="hero.badge">TTS Media · FTU Hà Nội</span>
+              <span class="eyebrow-meta" data-i18n="hero.availability">Truyền thông &amp; Sản xuất Đa phương tiện</span>
+            </div>
+
+            <h1 class="hero-title">
+              <span class="title-line">Nguyễn Duy Lâm</span>
+            </h1>
+
+            <p class="hero-lead" data-i18n="hero.bio">
+              Sinh viên Trường Đại học Ngoại thương, đam mê truyền thông và sản xuất nội dung đa phương tiện. Có kinh nghiệm thực hiện nội dung truyền thông, chụp ảnh, quay dựng video và thiết kế ấn phẩm trong môi trường giáo dục. Luôn chủ động, sáng tạo và chú trọng tính thẩm mỹ cũng như hiệu quả truyền tải của mỗi sản phẩm.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#videos" class="btn btn-primary">
+                <span data-i18n="hero.viewPortfolio">Khám phá Portfolio</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <a href="CV TTS Media - Nguyen Duy Lam.pdf" target="_blank" rel="noopener" class="btn btn-outline">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                <span data-i18n="hero.downloadCv">Xem CV (PDF)</span>
+              </a>
+            </div>
+
+            <div class="hero-highlights">
+              <div class="highlight-stat">
+                <span class="stat-num">FTU</span>
+                <span class="stat-label" data-i18n="hero.stat1">Kinh tế Quốc tế · 2023–Nay</span>
+              </div>
+              <div class="highlight-divider" aria-hidden="true"></div>
+              <div class="highlight-stat">
+                <span class="stat-num">2.4K+</span>
+                <span class="stat-label" data-i18n="hero.stat2">Fanpage "Chuyện nhà FYU"</span>
+              </div>
+              <div class="highlight-divider" aria-hidden="true"></div>
+              <div class="highlight-stat">
+                <span class="stat-num">200+</span>
+                <span class="stat-label" data-i18n="hero.stat3">Truyền thông nội bộ Đoàn FTU</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal" data-delay="120">
+            <div class="portrait-frame">
+              <div class="portrait-backdrop" aria-hidden="true"></div>
+              <img src="assets/avatar.png" alt="Chân dung Nguyễn Duy Lâm" class="portrait-img" />
+              <div class="portrait-caption">
+                <span class="caption-dot" aria-hidden="true"></span>
+                <span>Đống Đa, Hà Nội · Foreign Trade University</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- About Bento: Học vấn, Kỹ năng, Liên hệ -->
+        <div class="about-bento">
+          <!-- Học vấn -->
+          <article class="card about-card reveal">
+            <div class="card-header">
+              <span class="card-index">01.A</span>
+              <div class="card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+            </div>
+            <h2 class="card-title" data-i18n="about.eduTitle">Học vấn</h2>
+
+            <div class="edu-timeline">
+              <div class="edu-item">
+                <span class="edu-period">2023 – <span data-i18n="common.present">Nay</span></span>
+                <h3 class="edu-school" data-i18n="about.ftu">Trường Đại học Ngoại thương (FTU Hà Nội)</h3>
+                <p class="edu-major" data-i18n="about.ftuMajor">Chuyên ngành Kinh tế Quốc tế</p>
+              </div>
+              <div class="edu-item">
+                <span class="edu-period">2020 – 2023</span>
+                <h3 class="edu-school" data-i18n="about.highschool">Trường THPT Chuyên Lê Quý Đôn</h3>
+                <p class="edu-major" data-i18n="about.highschoolLoc">Tỉnh Điện Biên</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Kỹ năng -->
+          <article class="card about-card reveal" data-delay="80">
+            <div class="card-header">
+              <span class="card-index">01.B</span>
+              <div class="card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+            </div>
+            <h2 class="card-title" data-i18n="about.skillsTitle">Kỹ năng</h2>
+
+            <ul class="skill-list">
+              <li data-i18n="about.skill1">Biên tập nội dung truyền thông</li>
+              <li data-i18n="about.skill2">Thiết kế ấn phẩm</li>
+              <li data-i18n="about.skill3">Sử dụng máy ảnh</li>
+              <li data-i18n="about.skill4">Kỹ năng quay – dựng phim</li>
+              <li data-i18n="about.skill5">Làm việc nhóm, quản lý thời gian, tổ chức sự kiện</li>
+            </ul>
+
+            <div class="tools-block">
+              <span class="tools-label" data-i18n="about.toolsLabel">Công cụ sử dụng</span>
+              <div class="tools-grid">
+                <div class="tool-chip" title="CapCut">
+                  <span class="tool-badge">CC</span>
+                  <span>CapCut</span>
+                </div>
+                <div class="tool-chip" title="Canva">
+                  <span class="tool-badge">Cv</span>
+                  <span>Canva</span>
+                </div>
+                <div class="tool-chip" title="Adobe Lightroom">
+                  <span class="tool-badge">Lr</span>
+                  <span>Lightroom</span>
+                </div>
+                <div class="tool-chip" title="Adobe Illustrator">
+                  <span class="tool-badge">Ai</span>
+                  <span>Illustrator</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Liên hệ -->
+          <article class="card about-card contact-card reveal" id="contact-card" data-delay="160">
+            <div class="card-header">
+              <span class="card-index">01.C</span>
+              <div class="card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+            </div>
+            <h2 class="card-title" data-i18n="about.contactTitle">Liên hệ</h2>
+            <p class="contact-intro" data-i18n="about.contactIntro">Sẵn sàng kết nối cho các cơ hội thực tập truyền thông, sản xuất video và nhiếp ảnh sự kiện.</p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-label" data-i18n="about.phoneLabel">Điện thoại</span>
+                <div class="contact-value-row">
+                  <a href="tel:0969647405" class="contact-link">0969647405</a>
+                  <button class="copy-btn" type="button" data-copy="0969647405" aria-label="Sao chép số điện thoại" data-i18n="common.copy">Sao chép</button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <div class="contact-value-row">
+                  <a href="mailto:ndlam.work@gmail.com" class="contact-link">ndlam.work@gmail.com</a>
+                  <button class="copy-btn" type="button" data-copy="ndlam.work@gmail.com" aria-label="Sao chép email" data-i18n="common.copy">Sao chép</button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label" data-i18n="about.locationLabel">Khu vực</span>
+                <span class="contact-text" data-i18n="about.locationVal">Đống Đa - Hà Nội</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: KINH NGHIỆM (Experience)
+         ========================================================= -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">02 · <span data-i18n="exp.kicker">WORK EXPERIENCE</span></span>
+          <h2 class="section-title" data-i18n="exp.title">Kinh nghiệm làm việc</h2>
+          <p class="section-subtitle" data-i18n="exp.subtitle">Thực tiễn triển khai nội dung đa phương tiện, thiết kế ấn phẩm và truyền thông sự kiện trong môi trường giáo dục.</p>
+        </div>
+
+        <div class="experience-card card reveal">
+          <div class="exp-meta-col">
+            <span class="exp-date-badge">1/2026 – 7/2026</span>
+            <h3 class="exp-org" data-i18n="exp.org">Trường phổ thông Liên cấp Olympia</h3>
+            <p class="exp-role" data-i18n="exp.role">Thực tập sinh truyền thông</p>
+            <div class="exp-tags">
+              <span class="tag" data-i18n="exp.tag1">Social Content</span>
+              <span class="tag" data-i18n="exp.tag2">Thiết kế ấn phẩm</span>
+              <span class="tag" data-i18n="exp.tag3">Quay &amp; Dựng Video</span>
+              <span class="tag" data-i18n="exp.tag4">Sự kiện</span>
+            </div>
+          </div>
+
+          <div class="exp-detail-col">
+            <h4 class="exp-detail-heading" data-i18n="exp.respHeading">Nhiệm vụ &amp; Đóng góp chính</h4>
+            <ul class="bullet-list">
+              <li data-i18n="exp.b1">Sáng tạo nội dung và biên tập bài viết cho fanpage Facebook, đảm bảo thống nhất thông điệp và hình ảnh thương hiệu.</li>
+              <li data-i18n="exp.b2">Thiết kế ấn phẩm truyền thông phục vụ các chiến dịch tuyển sinh, sự kiện và hoạt động của nhà trường.</li>
+              <li data-i18n="exp.b3">Quay, chụp và dựng video truyền thông, phối hợp với bộ phận Marketing để sản xuất nội dung đa phương tiện.</li>
+              <li data-i18n="exp.b4">Hỗ trợ triển khai truyền thông cho các sự kiện của trường, phối hợp với nhiều bộ phận để hoàn thành sản phẩm đúng tiến độ.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: HOẠT ĐỘNG NGOẠI KHÓA (Extracurricular)
+         ========================================================= -->
+    <section id="activities" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">03 · <span data-i18n="act.kicker">EXTRACURRICULAR ACTIVITIES</span></span>
+          <h2 class="section-title" data-i18n="act.title">Hoạt động ngoại khóa</h2>
+          <p class="section-subtitle" data-i18n="act.subtitle">Hành trình sáng tạo nội dung, xây dựng nhận diện và sản xuất phim – MV cùng Đoàn Thanh niên Trường Đại học Ngoại thương.</p>
+        </div>
+
+        <div class="org-banner reveal">
+          <div class="org-banner-left">
+            <span class="org-period">2023 – 2024</span>
+            <h3 class="org-name" data-i18n="act.org">Đoàn Thanh niên Trường Đại học Ngoại thương</h3>
+          </div>
+          <span class="org-pill">Foreign Trade University Youth Union</span>
+        </div>
+
+        <div class="activities-grid">
+          <article class="card activity-card reveal">
+            <div class="activity-header">
+              <span class="activity-badge" data-i18n="act.role1Badge">Truyền thông &amp; Thiết kế</span>
+              <h3 class="activity-role" data-i18n="act.role1">Thành viên Ban Tư tưởng - Văn hóa</h3>
+            </div>
+            <ul class="bullet-list">
+              <li data-i18n="act.r1b1">Phụ trách truyền thông nội bộ cho hơn 200 thành viên của tổ chức.</li>
+              <li data-i18n="act.r1b2">Lên ý tưởng và biên tập nội dung cho fanpage "Chuyện nhà FYU" (2.4K+ người theo dõi).</li>
+              <li data-i18n="act.r1b3">Thiết kế bộ nhận diện chương trình Tập huấn FYU 2024 "Đoàn tụ" và áo đồng phục của Ban.</li>
+            </ul>
+          </article>
+
+          <article class="card activity-card reveal" data-delay="100">
+            <div class="activity-header">
+              <span class="activity-badge" data-i18n="act.role2Badge">Sản xuất Phim &amp; MV</span>
+              <h3 class="activity-role">Thành viên FYU PRODUCTION GEN 8</h3>
+            </div>
+            <ul class="bullet-list">
+              <li data-i18n="act.r2b1">Tham gia xây dựng kịch bản, quay và dựng phim cho dự án phim ngắn "Phong thư màu nắng".</li>
+              <li data-i18n="act.r2b2">Thực hiện kịch bản và hậu kỳ MV "Ngoại thương đợi chờ".</li>
+            </ul>
+            <div class="activity-projects">
+              <a href="#videos" class="inline-project-link" data-video-id="phong-thu">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                <span>Phim ngắn "Phong thư màu nắng"</span>
+              </a>
+              <a href="#videos" class="inline-project-link" data-video-id="ngoai-thuong-doi-cho">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                <span>MV "Ngoại thương đợi chờ"</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: VIDEO PORTFOLIO
+         ========================================================= -->
+    <section id="videos" class="section section-alt">
+      <div class="container">
+        <div class="section-heading-row reveal">
+          <div class="section-heading">
+            <span class="section-kicker">04 · VIDEO PORTFOLIO</span>
+            <h2 class="section-title" data-i18n="vid.title">Sản phẩm Video &amp; Phim ngắn</h2>
+            <p class="section-subtitle" data-i18n="vid.subtitle">Các dự án xây dựng kịch bản, quay phim, dựng phim và hậu kỳ trong môi trường sinh viên &amp; giáo dục.</p>
+          </div>
+          <div class="filter-group" id="videoFilters" role="tablist" aria-label="Lọc dự án video">
+            <button class="filter-btn active" type="button" data-filter="all" data-i18n="filter.all">Tất cả</button>
+            <button class="filter-btn" type="button" data-filter="narrative" data-i18n="vid.filterNarrative">Phim ngắn &amp; MV</button>
+            <button class="filter-btn" type="button" data-filter="media" data-i18n="vid.filterMedia">Truyền thông giáo dục</button>
+          </div>
+        </div>
+
+        <div class="video-grid" id="videoGrid">
+          <!-- Rendered dynamically via script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: PHOTO PORTFOLIO
+         ========================================================= -->
+    <section id="photos" class="section">
+      <div class="container">
+        <div class="section-heading-row reveal">
+          <div class="section-heading">
+            <span class="section-kicker">05 · PHOTO PORTFOLIO</span>
+            <h2 class="section-title" data-i18n="pho.title">Nhiếp ảnh &amp; Ấn phẩm Thị giác</h2>
+            <p class="section-subtitle" data-i18n="pho.subtitle">Tư liệu sự kiện, chân dung học đường, bộ nhận diện chương trình và góc nhìn đời thường qua ống kính máy ảnh.</p>
+          </div>
+          <div class="filter-group" id="photoFilters" role="tablist" aria-label="Lọc bộ ảnh">
+            <button class="filter-btn active" type="button" data-filter="all" data-i18n="filter.all">Tất cả</button>
+            <button class="filter-btn" type="button" data-filter="event" data-i18n="pho.filterEvent">Sự kiện &amp; Giáo dục</button>
+            <button class="filter-btn" type="button" data-filter="design" data-i18n="pho.filterDesign">Nhận diện &amp; Phim trường</button>
+            <button class="filter-btn" type="button" data-filter="lifestyle" data-i18n="pho.filterLife">Đời sống &amp; Campus</button>
+          </div>
+        </div>
+
+        <div class="photo-grid" id="photoGrid">
+          <!-- Rendered dynamically via script.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark">NDL</span>
+        <div>
+          <p class="footer-name">Nguyễn Duy Lâm</p>
+          <p class="footer-meta" data-i18n="footer.meta">Sinh viên Kinh tế Quốc tế · Đại học Ngoại thương Hà Nội</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="mailto:ndlam.work@gmail.com">ndlam.work@gmail.com</a>
+        <span aria-hidden="true">·</span>
+        <a href="tel:0969647405">0969647405</a>
+        <span aria-hidden="true">·</span>
+        <a href="CV TTS Media - Nguyen Duy Lam.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+      </div>
+
+      <p class="footer-copy">© <span id="yearNow">2026</span> Nguyễn Duy Lâm</p>
+    </div>
+  </footer>
+
+  <!-- Video Detail & Player Modal -->
+  <div class="modal-overlay" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle" hidden>
+    <div class="modal-card modal-video-card">
+      <button class="modal-close" id="closeVideoModal" type="button" aria-label="Đóng">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="modal-media-stage" id="videoStage"></div>
+      <div class="modal-body">
+        <div class="modal-meta-row">
+          <span class="modal-badge" id="videoModalOrg"></span>
+          <span class="modal-year" id="videoModalYear"></span>
+        </div>
+        <h3 class="modal-title" id="videoModalTitle"></h3>
+        <p class="modal-role-line" id="videoModalRole"></p>
+        <p class="modal-desc" id="videoModalDesc"></p>
+        <div class="modal-tools" id="videoModalTools"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Photo Lightbox Modal -->
+  <div class="modal-overlay" id="photoModal" role="dialog" aria-modal="true" aria-labelledby="photoModalTitle" hidden>
+    <div class="modal-card modal-photo-card">
+      <button class="modal-close" id="closePhotoModal" type="button" aria-label="Đóng">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <button class="lightbox-nav lightbox-prev" id="prevPhotoBtn" type="button" aria-label="Ảnh trước">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <button class="lightbox-nav lightbox-next" id="nextPhotoBtn" type="button" aria-label="Ảnh tiếp theo">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+      <div class="lightbox-image-wrap">
+        <img id="photoModalImg" src="" alt="" />
+      </div>
+      <div class="modal-body">
+        <div class="modal-meta-row">
+          <span class="modal-badge" id="photoModalCat"></span>
+          <span class="modal-year" id="photoModalSpecs"></span>
+        </div>
+        <h3 class="modal-title" id="photoModalTitle"></h3>
+        <p class="modal-desc" id="photoModalDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
